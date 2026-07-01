@@ -8,10 +8,17 @@
       "bundleIdentifier": "com.hammerandchisel.discord",
       "developerName": "Pixelcord",
       "iconURL": "https://cdn.pixelcord.com.br/uploads/image-a005087cdafda23dabae78aae6f81908.png",
-      "localizedDescription": "Pixelcord \u2014 a Discord mobile client mod (iOS). Loads the Pixelcord bundle into Discord.",
+      "localizedDescription": "Pixelcord — a Discord mobile client mod (iOS). Loads the Pixelcord bundle into Discord.",
       "subtitle": "A Discord client mod",
       "tintColor": "5865f2",
-      "versions": [],
+      "versions": [
+        {
+          "version": "328.0",
+          "date": "2026-07-01",
+          "size": 92004891,
+          "downloadURL": "https://github.com/pixel-cord/Pixelios/releases/download/v328.0/Pixelcord.ipa"
+        }
+      ],
       "appPermissions": {}
     }
   ],
