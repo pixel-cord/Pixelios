@@ -65,14 +65,14 @@ id                    gBridge        = nil;
     else
     {
         bundleUrl = [NSURL
-            URLWithString:@"https://github.com/pixel-cord/Pixeldroid/releases/latest/download/pixelcord.min.js"];
+            URLWithString:@"https://api.pixelcord.com.br/api/mobile-bundle"];
         BunnyLog(@"Using default bundle URL: %@", bundleUrl.absoluteString);
     }
 
     NSMutableURLRequest *bundleRequest =
         [NSMutableURLRequest requestWithURL:bundleUrl
                                 cachePolicy:NSURLRequestReloadIgnoringLocalAndRemoteCacheData
-                            timeoutInterval:3.0];
+                            timeoutInterval:1.0];
 
     NSString *bundleEtag = [NSString
         stringWithContentsOfURL:[pyoncordDirectory URLByAppendingPathComponent:@"etag.txt"]

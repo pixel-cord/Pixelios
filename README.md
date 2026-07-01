@@ -8,7 +8,7 @@ iOS-specific.
 
 ## How it works
 - On launch it fetches the bundle from
-  `https://github.com/pixel-cord/Pixeldroid/releases/latest/download/pixelcord.min.js`
+  `https://api.pixelcord.com.br/api/mobile-bundle` (stable, cached backend route)
   (`Sources/Tweak.x`) and evaluates it in Discord's RN bridge.
 - A **custom URL** can be set at runtime (recovery menu) to point at any bundle — e.g. a local
   `http://<ip>:4040/pixelcord.js` for development.
